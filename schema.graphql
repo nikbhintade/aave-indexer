@@ -1,0 +1,17 @@
+type Liquidations {
+    id: ID!
+    collateralAsset: String!
+    debtAsset: String!
+    user: String!
+    debtToCover: BigInt!
+    debtToCoverPrecision: Float
+    debtToCoverUSD: Float
+    liquidatedCollateralAmount: BigInt!
+    liquidatedCollateralAmountPrecision: Float
+    liquidatedCollateralAmountUSD: Float
+    liquidator: String!
+    receiveAToken: Boolean!
+    hash: String!
+    timestamp: Int!
+    valueCaptured: Float
+}

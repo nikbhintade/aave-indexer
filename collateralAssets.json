@@ -1,0 +1,111 @@
+{
+    "data": {
+        "LiquidationCall": [
+            {
+                "collateralAsset": "0x111111111117dC0aa78b770fA6A738034120C302"
+            },
+            {
+                "collateralAsset": "0x18084fbA666a33d37592fA2633fD49a74DD93a88"
+            },
+            {
+                "collateralAsset": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984"
+            },
+            {
+                "collateralAsset": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599"
+            },
+            {
+                "collateralAsset": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0"
+            },
+            {
+                "collateralAsset": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3"
+            },
+            {
+                "collateralAsset": "0x514910771AF9Ca656af840dff83E8264EcF986CA"
+            },
+            {
+                "collateralAsset": "0x5A98FcBEA516Cf06857215779Fd812CA3beF1B32"
+            },
+            {
+                "collateralAsset": "0x5f98805A4E8be255a32880FDeC7F6728C6568bA0"
+            },
+            {
+                "collateralAsset": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642"
+            },
+            {
+                "collateralAsset": "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+            },
+            {
+                "collateralAsset": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8"
+            },
+            {
+                "collateralAsset": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0"
+            },
+            {
+                "collateralAsset": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9"
+            },
+            {
+                "collateralAsset": "0x8236a87084f8B84306f72007F36F2618A5634494"
+            },
+            {
+                "collateralAsset": "0x83F20F44975D03b1b09e64809B757c47f942BEeA"
+            },
+            {
+                "collateralAsset": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+            },
+            {
+                "collateralAsset": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2"
+            },
+            {
+                "collateralAsset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+            },
+            {
+                "collateralAsset": "0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7"
+            },
+            {
+                "collateralAsset": "0xA35b1B31Ce002FBF2058D22F30f95D405200A15b"
+            },
+            {
+                "collateralAsset": "0xae78736Cd615f374D3085123A210448E74Fc6393"
+            },
+            {
+                "collateralAsset": "0xAf5191B0De278C7286d6C7CC6ab6BB8A73bA2Cd6"
+            },
+            {
+                "collateralAsset": "0xba100000625a3754423978a60c9317c58a424e3D"
+            },
+            {
+                "collateralAsset": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704"
+            },
+            {
+                "collateralAsset": "0xC011a73ee8576Fb46F5E1c5751cA3B9Fe0af2a6F"
+            },
+            {
+                "collateralAsset": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+            },
+            {
+                "collateralAsset": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72"
+            },
+            {
+                "collateralAsset": "0xC96dE26018A54D51c097160568752c4E3BD6C364"
+            },
+            {
+                "collateralAsset": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+            },
+            {
+                "collateralAsset": "0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee"
+            },
+            {
+                "collateralAsset": "0xD533a949740bb3306d119CC777fa900bA034cd52"
+            },
+            {
+                "collateralAsset": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+            },
+            {
+                "collateralAsset": "0xdC035D45d973E3EC169d2276DDab16f1e407384F"
+            },
+            {
+                "collateralAsset": "0xf1C9acDc66974dFB6dEcB12aA385b9cD01190E38"
+            }
+        ]
+    }
+}

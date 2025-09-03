@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=./node_modules/envio/evm.schema.json
+name: aave
+networks:
+    - id: 1
+      start_block: 0
+      contracts:
+          - name: AaveL1
+            address:
+                - 0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2
+            handler: src/EventHandlers.ts
+            events:
+                - event: LiquidationCall(address indexed collateralAsset, address indexed debtAsset, address indexed user, uint256 debtToCover, uint256 liquidatedCollateralAmount, address liquidator, bool receiveAToken)
+                  field_selection:
+                      transaction_fields:
+                          - "hash"
+                          - "value"
+unordered_multichain_mode: true
+preload_handlers: true
+raw_events: true
