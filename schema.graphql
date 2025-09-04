@@ -15,3 +15,16 @@ type Liquidations {
     timestamp: Int!
     valueCaptured: Float
 }
+
+type Liquidator {
+    id: ID!
+    totalValueCapturedUSD: Float!
+    totalLiquidations: Int!
+}
+
+type LiquidatorEarningSnapshot{
+    id: ID!
+    liquidator: String!
+    totalValueCapturedUSD: Float!
+    timestamp: Int!
+}

@@ -51,7 +51,7 @@ interface GraphQLResponse {
     };
 }
 
-interface PriceResponse {
+export interface PriceResponse {
     coins: Record<
         string,
         {
@@ -63,8 +63,11 @@ interface PriceResponse {
     >;
 }
 
-async function fetchJSON<T>(url: string, options?: RequestInit): Promise<T> {
-    let defiLlamaRes;
+export async function fetchJSON<T>(
+    url: string,
+    options?: RequestInit,
+): Promise<T> {
+    let defiLlamaRes: Response;
     try {
         defiLlamaRes = await fetch(url, options);
     } catch (error) {

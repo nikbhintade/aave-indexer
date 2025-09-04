@@ -71,5 +71,6 @@ AaveL1.LiquidationCall.handler(
     context.Liquidations.set(
       entity,
     );
+    
   },
 );
